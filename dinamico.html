@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oráculo del Futuro</title>
+</head>
+
+<body>
+
+<section>
+
+<h1>Oráculo del Futuro</h1>
+<p>Presiona el botón para conocer tu predicción.</p>
+
+<button onclick="predecir()">Consultar al Oráculo</button>
+
+<p id="resultado"></p>
+
+<script>
+
+let predicciones = [
+"Pronto descubrirás una nueva oportunidad.",
+"Un reto inesperado te ayudará a crecer.",
+"Algo que esperas llegará antes de lo que imaginas.",
+"Conocerás a alguien que cambiará tus planes.",
+"Una decisión importante traerá buenos resultados."
+];
+
+function predecir() {
+
+let indiceAleatorio = Math.floor(Math.random() * predicciones.length);
+
+let mensaje = predicciones[indiceAleatorio];
+
+document.getElementById("resultado").textContent = mensaje;
+
+console.log("Predicción emitida con éxito");
+
+}
+
+</script>
+
+</section>
+
+</body>
+</html>

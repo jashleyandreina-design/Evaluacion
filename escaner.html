@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+</head>
+
+<body>
+
+<section>
+
+<h1>El Enigma del Escáner</h1>
+<p>Descubramos qué tipo de dato ingresa oziozi!!</p>
+
+<p id="resultado"></p>
+
+<script>
+
+let entrada = prompt("Escribe cualquier número:");
+
+let tipoOriginal = typeof entrada;
+
+let numero = Number(entrada);
+
+let esNumero = !isNaN(numero);
+
+let mensaje;
+
+if (esNumero) {
+    mensaje = "Ingresaste: " + entrada +
+    ". Tipo original: " + tipoOriginal +
+    ". Después de convertirlo es un número.";
+} else {
+    mensaje = "Ingresaste: " + entrada +
+    ". Tipo original: " + tipoOriginal +
+    ". No es un número válido.";
+}
+
+document.getElementById("resultado").textContent = mensaje;
+
+</script>
+
+</section>
+
+</body>
+</html>

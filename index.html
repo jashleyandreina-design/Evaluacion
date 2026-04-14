@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Bienvenida</title>
+</head>
+
+<body>
+    <section>
+        <h1>¡Bienvenido Estimado Usuario!</h1>
+        <br>
+ <b> <p>*A partir de ahora se realizaran una serie de preguntas amistosas al usuario ^^ </p></b>
+        <br>
+    <button>Click</button>
+
+    <script>
+        const button = document.querySelector("button");
+
+        button.onclick = function () {
+            let name = prompt("Hola, usuario! ¿Cual es tu nombre?");
+
+            if (name === null || name.trim() === "") {
+             alert("No escribiste tu nombre. Intenta nuevamente.");
+             return;
+            }
+            
+            alert("Hi " + name +", nice to meet you!");
+         let genero = prompt( name + " ¿Cual es tu genero de pelicula preferido?");
+
+            if (genero === null || genero.trim() === "") {
+         alert("No respondiste la pregunta sobre películas.");
+          return;
+          }
+
+
+            alert("Tienes un excelente gusto en peliculas!! " + name);
+
+          alert("Hola " + name + "! Veo que te gustan las películas de " + genero + ". ¡Excelente elección!");
+
+          console.log("El bot terminó su tarea correctamente.");
+
+}
+
+    </script>
+    </section>
+</body>
+</htm>

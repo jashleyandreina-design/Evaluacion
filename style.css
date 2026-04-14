@@ -1,0 +1,52 @@
+/* Estilo general de la página */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #6dd5ed, #2193b0);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Contenedor */
+section {
+    background: white;
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    width: 400px;
+    box-shadow: 0px 5px 20px rgba(0,0,0,0.2);
+}
+
+/* Título */
+h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Texto */
+p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* Botón */
+button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2193b0;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse */
+button:hover {
+    background-color: #176d85;
+    transform: scale(1.05);
+}

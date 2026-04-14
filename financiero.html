@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conversor de Precio de Videojuegos</title>
+</head>
+
+<body>
+
+<section>
+
+<h1>Conversor de Precios</h1>
+<p>Convierte el precio de un videojuego de dólares a moneda local.</p>
+
+<button onclick="convertir()">Convertir precio</button>
+
+<script>
+
+const valorDolar = 59; 
+
+function convertir() {
+
+let precioTexto = prompt("Introduce el precio del juego en dólares:");
+
+let precioDolares = parseFloat(precioTexto);
+
+let precioLocal = precioDolares * valorDolar;
+
+alert("El precio del juego en moneda local es: " + precioLocal);
+
+}
+
+</script>
+
+</section>
+
+</body>
+</html>
